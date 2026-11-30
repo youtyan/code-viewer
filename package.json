@@ -65,7 +65,7 @@
   ],
   "license": "MIT",
   "devDependencies": {
-    "@biomejs/biome": "2.6.6",
+    "@biomejs/biome": "2.6.9",
     "@happy-dom/global-registrator": "^21.0.4",
     "@types/better-sqlite3": "^9.6.0",
     "@types/d3-dsv": "3.0.7",
@@ -90,14 +90,14 @@
   },
   "optionalDependencies": {
     "@lydell/node-pty": "^1.2.0-beta.18",
-    "better-sqlite3": "13.0.3"
+    "better-sqlite3": "13.2.0"
   },
   "packageManager": "pnpm@10.34.0",
   "engines": {
     "node": ">=22.14.0"
   },
   "dependencies": {
-    "@redis/client": "6.3.1",
+    "@redis/client": "6.4.0",
     "mysql2": "3.24.6",
     "pg": "8.23.1"
   }
