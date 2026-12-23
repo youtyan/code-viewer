@@ -98,7 +98,7 @@
   },
   "dependencies": {
     "@redis/client": "6.3.1",
-    "mysql2": "3.24.6",
+    "mysql2": "3.25.0",
     "pg": "8.23.1"
   }
 }
